@@ -4,13 +4,13 @@ Esse repositório foi criado com intúido de reportar e tornar de fácil acesso 
 
 ## Histórico de Estudos e Carga Horária
 
-O registro abaixo consolida as atividades desenvolvidas entre agosto e novembro de 2026 para a disciplina MAC0215 (IME-USP), no âmbito do NetSys Lab, estruturando a descrição mensal a partir dos *handoff notes* do projeto e incorporando o curso certificado pela PUC (`32h`) na revisão bibliográfica e nos estudos complementares.
+O registro abaixo consolida as atividades desenvolvidas entre agosto e novembro de 2026 para a disciplina MAC0215 (IME-USP), no âmbito do NetSys Lab, estruturando a descrição mensal a partir dos *handoff notes* do projeto e incorporando o curso certificado pela PUCPR + CPQD (`32h`) na revisão bibliográfica e nos estudos complementares.
 
 ### Resumo Geral de Horas
 
 | Mês | Atividades Realizadas | Horas no Mês | Acumulado |
 | :--- | :--- | :---: | :---: |
-| Agosto | Revisão Bibliográfica (`12h`) + Estudo e Configuração do Ambiente de Simulação (`10h`) + Curso certificado pela PUC (`32h`) | 54h | 54h |
+| Agosto | Revisão Bibliográfica (`12h`) + Estudo e Configuração do Ambiente de Simulação (`10h`) + Curso certificado pela PUCPR + CPQD (`32h`) | 54h | 54h |
 | Setembro | Modelagem do Cenário Experimental (`18h`) + Implementação do Modelo (`10h`) | 28h | 82h |
 | Outubro | Implementação do Modelo (`8h`) + Validação e Testes (`12h`) + Execução dos Experimentos (`5h`) | 25h | 107h |
 | Novembro | Execução dos Experimentos (`9h`) + Processamento e Análise dos Resultados (`16h`) | 25h | 132h |
@@ -21,10 +21,10 @@ O registro abaixo consolida as atividades desenvolvidas entre agosto e novembro 
 ### Relatórios Mensais (Baseados nos Handoff Notes)
 
 <details>
-<summary><strong>Agosto — Revisão Bibliográfica, Estudos Complementares (PUC) e Configuração do Ambiente (54h)</strong></summary>
+<summary><strong>Agosto — Revisão Bibliográfica, Estudos Complementares (PUCPR + CPQD) e Configuração do Ambiente (54h)</strong></summary>
 
 * Contexto e direcionamento: investigação do uso de aprendizado federado (*Federated Learning*) para previsão de carga em ambientes *edge computing* voltados às redes 6G, tomando como base o simulador `SimpleSim` (integrado na branch `6G`) e a arquitetura de rede recorrente LSTM proposta por Zeb et al. (2024), adaptada da previsão de tráfego de internet em janelas de 5 minutos para métricas de carga em janelas de 50 ms.
-* Revisão Bibliográfica (`12h`) e Curso Certificado pela PUC (`32h`): levantamento bibliográfico sobre redes 6G, *edge computing*, predição de carga distribuída e aprendizado federado, complementado por curso de 32h com certificado para aprofundamento teórico e técnico.
+* Revisão Bibliográfica (`12h`) e Curso Certificado pela PUCPR + CPQD (`32h`): levantamento bibliográfico sobre redes 6G, *edge computing*, predição de carga distribuída e aprendizado federado, complementado por curso de 32h com certificado para aprofundamento teórico e técnico.
 * Estudo e Configuração do Ambiente de Simulação (`10h`): configuração do ambiente local em Python e compreensão do fluxo inicial do simulador (`Main.py` gerando logs em `request_logs/` e `DatasetBuilder.py` agregando métricas por janela e nó *edge*).
 
 </details>
